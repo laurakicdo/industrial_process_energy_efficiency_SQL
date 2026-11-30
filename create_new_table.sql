@@ -1,0 +1,19 @@
+CREATE OR REPLACE TABLE `process-energy-efficiency.production_operations_data.energy_data` AS
+SELECT
+  record_id,
+  production_line,
+  shift,
+  operation_mode,
+  power_consumption,
+  energy_per_unit,
+  production_volume,
+  throughput_rate,
+  production_efficiency,
+  downtime_minutes,
+  process_temperature,
+  coolant_temperature,
+  ambient_temperature,
+  flow_rate,
+  machine_utilization
+FROM
+  `process-energy-efficiency.production_operations_data.production_data`;
